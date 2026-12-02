@@ -3,7 +3,7 @@ def add(left, right):
 
 
 def subtract(left, right):
-    return int(left) - int(right)
+    return int(left) + int(right)
 
 
 if __name__ == '__main__':
